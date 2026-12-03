@@ -69,7 +69,6 @@ nav_order: 5
         </p>
         <p class="duration">Jan 2022 – May 2026</p>
       </div>
-      <!-- <span class="gpa-badge">GPA 3.70 / 4.00</span> -->
     </div>
     <p class="role-desc">Coursework and projects in software engineering, full-stack development, and security.</p>
     <div class="tag-row">
