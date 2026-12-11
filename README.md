@@ -43,7 +43,6 @@ The `resume/` folder is excluded from the published site, so only the PDF is pub
 | About page (bio, profile photo) | `_pages/about.md`, `assets/img/prof_pic.jpeg`                      |
 | News on the About page          | `_news/` (one Markdown file per item, named `YYYY-MM-DD-title.md`) |
 | Publications                    | `_bibliography/papers.bib`                                         |
-| Education / Experience pages    | `_pages/education.md`, `_pages/experience.md`                      |
 | Projects                        | `_projects/`                                                       |
 | Social links                    | `_data/socials.yml`                                                |
 | Site settings                   | `_config.yml`                                                      |
